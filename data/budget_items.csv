@@ -1,0 +1,28 @@
+item_name, category_id, budget_amount
+Rent, 1, 1125.00
+Electric, 1,  100.00
+Internet, 1, 80.00
+Phone, 1,  86.00
+Car Payment, 1,  538.58
+Car Insurance, 1, 279.36
+Gas, 1, 150.00
+Emergencies, 1, 25.00
+
+Groceries, 2, 400.00
+Takeout, 2,  150.00
+Work Snacks, 2, 40.00
+Entertainment, 2,  50.00
+
+Amazon, 3, 100.00
+Salon, 3,  45.00
+Misc, 3,  50.00
+
+BotM, 4,  54.00
+YouTubeTV, 4, 83.00
+BetterMe, 4, 40.00
+Ahri, 4, 75.00
+
+Car Loan Payment, 5, 538.58
+Credit Card 1 Payment, 5, 50.00
+Credit Card 2 Payment, 5, 45.00
+Student Loan Payment, 5, 75.00
